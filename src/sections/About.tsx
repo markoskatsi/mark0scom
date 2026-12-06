@@ -31,11 +31,11 @@ const About = () => {
     <section id="about">
       <h1>{personal.name}</h1>
       <p>
-        I'm a First-Class Honours {kingston.degree} graduate from{" "}
-        <strong>{kingston.institution}</strong>. I'm passionate about full-stack
-        development and building projects that make a real difference in
-        people's daily lives. I'm currently looking for{" "}
-        <strong>opportunities</strong> to contribute and grow as a developer.
+        I'm a Junior Support Engineer at Soft Options, and a First-Class Honours
+        Computer Science graduate from Kingston University. I'm passionate about
+        full-stack development and building projects that make a real difference
+        in people's daily lives. I'm currently expanding my skills in C# and
+        .NET as I continue to grow as a developer.
       </p>
       <p>
         My interest in computers started young, getting my first PC and wanting
@@ -58,7 +58,9 @@ const About = () => {
         Get CV
       </Button>
 
-      <div className={`cv-form-container${showForm ? " cv-form-container--open" : ""}`}>
+      <div
+        className={`cv-form-container${showForm ? " cv-form-container--open" : ""}`}
+      >
         <CVForm
           onSubmit={handleSubmit}
           submitText={status === "Sending" ? "Sending..." : "Send CV"}
